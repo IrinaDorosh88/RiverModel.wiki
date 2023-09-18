@@ -1,2 +1,2 @@
 ### Content:
-* [UML Diagrams](https://github.com/IrinaDorosh88/RiverModel/wiki/%5BVersion-2%5D-UML-Diagrams)
+* [UML Diagrams](https://github.com/IrinaDorosh88/RiverModel/wiki/Version-2-%7C-UML-Diagrams)
